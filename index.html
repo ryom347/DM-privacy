@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="How DynamicMoon for Android handles notifications, notes, device permissions and local storage, and how to control or delete your data.">
+<title>Privacy Policy | DynamicMoon for Android</title>
+<style>
+:root{--bg:#f9fafc;--ink:#122039;--text:#36455a;--link:#245790;--rule:#d7e0ed;--glow:#e8effc}
+@media(prefers-color-scheme:dark){:root{--bg:#0b101b;--ink:#f1f5ff;--text:#c2cde1;--link:#9accff;--rule:#2a3950;--glow:#152742}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:1.05rem/1.69 system-ui,sans-serif;overflow-wrap:anywhere}
+header,main,footer{width:min(100% - 2.5rem,45rem);margin:auto}
+header{padding:clamp(2rem,6vw,4rem) 0 1rem}
+.brand{display:flex;align-items:center;gap:.65rem;font-weight:650;color:var(--ink)}
+svg{color:var(--link)}
+h1,h2,h3,strong{color:var(--ink)}
+h1,h2,h3{line-height:1.22;text-wrap:balance}
+h1{font-size:clamp(2.2rem,7vw,3.6rem);letter-spacing:-.045em;margin:2rem 0 .5rem}
+h2{font-size:1.53rem;letter-spacing:-.025em;margin:0 0 1rem}
+h3{font-size:1.1rem;margin:1.55rem 0 .35rem}
+p{margin:.35rem 0 1rem}
+.meta,footer{font-size:.92rem}
+.summary{padding:1.2rem 1.35rem;background:var(--glow);border-radius:1rem;margin:1.7rem 0 1rem}
+nav{display:flex;gap:.4rem 1.3rem;flex-wrap:wrap;font-size:.94rem;margin:1.4rem 0 .6rem}
+a{color:var(--link);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+section,footer{border-top:1px solid var(--rule);padding:2rem 0 1.2rem}
+footer{padding-bottom:3rem}
+ul{padding-left:1.3rem}li{margin-bottom:.65rem}
+@media print{nav,footer{display:none}body{background:white;color:black;font-size:11pt}h1,h2,h3,strong,a,.brand{color:black}h2,h3{break-after:avoid}section{padding:1rem 0}}
+</style>
+</head>
+<body>
+<header id="top">
+<div class="brand"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M26 5A16 16 0 1 0 35 24A14 14 0 0 1 26 5Z"/><ellipse cx="20" cy="20" rx="21" ry="7" fill="none" stroke="currentColor" transform="rotate(-34 20 20)"/><circle cx="32" cy="8" r="2.6" fill="currentColor"/></svg>DynamicMoon</div>
+<h1>Privacy Policy</h1>
+<p class="meta">Android · Version 0.25.0 · Last updated <time datetime="2026-12-20">December 20, 2026</time></p>
+<p class="summary"><strong>DynamicMoon works on your device.</strong> You do not need an account. The app has no internet permission and does not send your notes, notifications or usage data to the developer. It contains no advertising, analytics or third-party crash reporting SDKs. The developer does not sell your data.</p>
+<nav aria-label="On this page"><a href="#access">App access</a><a href="#sharing">Other apps</a><a href="#control">Storage and deletion</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section id="access">
+<h2>What the app can access and why</h2>
+<p>DynamicMoon displays information and shortcuts around your camera cutout. Some features continue to work while you use other apps or the phone is locked. What appears depends on your settings and the access you grant in Android.</p>
+<h3>Notifications, navigation and music</h3>
+<p>With notification access, Android can deliver notifications from multiple apps to DynamicMoon, including private messages. DynamicMoon checks the source app and notification type to decide what to show. Your display filters do not limit what Android can deliver to the notification listener.</p>
+<p>DynamicMoon can read sender names, titles, message text, icons, actions and download progress. It can also recognize directions and destinations in navigation alerts. Automatic navigation detection and music controls can work independently of ordinary notification filters.</p>
+<p>Media sessions provide playback status, track titles, artists and album artwork. DynamicMoon uses this information for playback controls and Orbit animations. It does not record audio or sample the microphone.</p>
+<h3>Accessibility service and overlays</h3>
+<p>If you enable the Android Accessibility Service, DynamicMoon places controls near the camera cutout. Taps, holds and swipes on those controls trigger your chosen shortcuts or open the Satellite menu. The service cannot retrieve other apps’ window contents and does not log keystrokes. The screenshot shortcut asks Android to take a screenshot only when you invoke it.</p>
+<p>Permission to display over other apps lets DynamicMoon show floating controls. A foreground service can keep the overlay active. Notification permission lets the app display its own status and alerts.</p>
+<p><strong>Lock screen visibility.</strong> If you enable lock screen displays, someone nearby may see notes, notification indicators or other details without unlocking your phone. Turn off the relevant lock screen options to keep them hidden. For protected actions, Android verifies your identity and returns the authentication result. DynamicMoon never receives your fingerprint, face data or device passcode.</p>
+<h3>Notes, images and shortcuts</h3>
+<p>Starship stores the notes you save, including text or images you select or share from another app. DynamicMoon can list launchable apps and read their names, icons and package identifiers so you can choose shortcuts, notification filters and Orbit colors.</p>
+<h3>Screen time and device status</h3>
+<p>With usage access enabled, DynamicMoon reads Android usage events and uses the times when the screen became interactive or inactive to estimate today’s screen time. It does not build a history of which apps you used.</p>
+<p>For status alerts, DynamicMoon can check battery and charging levels, connected accessories, Bluetooth, Wi-Fi, hotspot and VPN status, and settings such as airplane mode, location services, microphone mute and Do Not Disturb. It does not inspect network traffic or request GPS coordinates.</p>
+<p>Camera permission is used for the flashlight. DynamicMoon does not capture photos or video. A camera shortcut opens your camera app. Audio and vibration controls support sound settings and the alerts you choose for timers and countdowns.</p>
+</section>
+<section id="sharing">
+<h2>When information goes to another app</h2>
+<ul>
+<li><strong>Replies and controls.</strong> When you send a reply, DynamicMoon passes the text to the app that posted the notification. That app may send it to the recipient over the internet. Notification actions and playback commands also go to the app responsible for them.</li>
+<li><strong>Copying and screenshots.</strong> Copying a note places its text on the Android clipboard. Android manages screenshots and may save them in your photo library. Other apps may access or sync these items according to your device settings.</li>
+</ul>
+<p>Each receiving app or service handles information under its own privacy policy.</p>
+</section>
+<section id="control">
+<h2>Storage, deletion and permissions</h2>
+<p>DynamicMoon uses Android’s private app storage for saved notes, image copies, timer and countdown details, shortcuts and preferences. Android app backup is disabled. Live notifications and media details are held in memory for display and controls. DynamicMoon does not save a permanent notification archive. Android may supply active notifications again after a restart.</p>
+<ul>
+<li><strong>Delete a note</strong> from its detail view to remove the saved note and its attached image copy. The original image remains in its original location.</li>
+<li><strong>Revoke access</strong> in Android Settings under Accessibility, Notification access, Special app access or App permissions. Related features may stop working. Revoking access does not erase previously saved items.</li>
+<li><strong>Erase all local app data</strong> by opening Android Settings → Apps → DynamicMoon → Storage → Clear storage, or by uninstalling DynamicMoon. Saved settings and content remain until changed, removed or cleared. Menu names vary by device.</li>
+</ul>
+<p>Clearing DynamicMoon does not remove sent messages, clipboard items, screenshots or files managed by other apps. Delete those separately in the relevant app or system tool.</p>
+</section>
+<section>
+<h2>This website and policy updates</h2>
+<p>When you visit this page on GitHub Pages, GitHub logs your IP address for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. This page contains no analytics scripts or tracking pixels.</p>
+<p>If DynamicMoon’s data practices change, the developer will update this page and the date above.</p>
+</section>
+<section id="contact">
+<h2>Contact the developer</h2>
+<p>For privacy questions or requests, use the developer email listed under <strong>App support</strong> on DynamicMoon’s Google Play page. Please leave out private messages, personal screenshots and passwords.</p>
+</section>
+</main>
+<footer>DynamicMoon for Android &nbsp; · &nbsp; <a href="#top">Back to top</a></footer>
+</body>
+</html>
